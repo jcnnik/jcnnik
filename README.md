@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0C0F,100:3E7BFA&text=Jannik%20%C2%B7%20Verix&fontColor=F7F8FA&fontSize=62&fontAlignY=36&desc=machine%20learning%20%C2%B7%20reverse%20engineering%20%C2%B7%20systems&descAlignY=56&descSize=17&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0C0F%2C100:3E7BFA&text=Jannik%20%C2%B7%20Verix&fontColor=F7F8FA&fontSize=62&fontAlignY=36&desc=machine%20learning%20%C2%B7%20reverse%20engineering%20%C2%B7%20systems&descAlignY=56&descSize=17&animation=fadeIn">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:DBEAFE,100:6EA8FF&text=Jannik%20%C2%B7%20Verix&fontColor=0B0C0F&fontSize=62&fontAlignY=36&desc=machine%20learning%20%C2%B7%20reverse%20engineering%20%C2%B7%20systems&descAlignY=56&descSize=17&animation=fadeIn" alt="Jannik · Verix: machine learning, reverse engineering, systems" width="100%">
 </picture>
 
@@ -106,7 +106,7 @@ Binary analysis, Android app patching, Windows automation in PowerShell and smal
 <a href="https://jcnnik.github.io"><img src="https://img.shields.io/badge/Portfolio-jcnnik.github.io-2563EB?style=for-the-badge&labelColor=51565F" alt="Portfolio"></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3E7BFA,100:0B0C0F&section=footer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:3E7BFA%2C100:0B0C0F&section=footer">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6EA8FF,100:DBEAFE&section=footer" alt="" width="100%">
 </picture>
 
