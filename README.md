@@ -70,12 +70,12 @@ Links      : zen-browser.app · jcnnik.github.io
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jcnnik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6EA8FF&text_color=C9D1D9&icon_color=3E7BFA&rank_icon=github">
-  <img src="https://github-readme-stats.vercel.app/api?username=jcnnik&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=2563EB&text_color=0B0C0F&icon_color=2563EB&rank_icon=github" alt="GitHub stats" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jcnnik/jcnnik/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/jcnnik/jcnnik/output/stats.svg" alt="GitHub stats" height="165">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jcnnik&layout=compact&hide_border=true&bg_color=0D1117&title_color=6EA8FF&text_color=C9D1D9">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jcnnik&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=2563EB&text_color=0B0C0F" alt="Most used languages" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jcnnik/jcnnik/output/top-langs-dark.svg">
+  <img src="https://raw.githubusercontent.com/jcnnik/jcnnik/output/top-langs.svg" alt="Most used languages" height="165">
 </picture>
 
 <br><br>
@@ -88,8 +88,8 @@ Links      : zen-browser.app · jcnnik.github.io
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jcnnik&bg_color=0D1117&color=C9D1D9&line=3E7BFA&point=C9D1D9&area=true&area_color=13233F&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jcnnik&bg_color=FFFFFF&color=0B0C0F&line=2563EB&point=0B0C0F&area=true&area_color=DBEAFE&hide_border=true" alt="Contribution activity graph" width="92%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jcnnik&bg_color=0D1117&color=C9D1D9&line=3E7BFA&point=C9D1D9&area=true&area_color=13233F&hide_border=true">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jcnnik&bg_color=FFFFFF&color=0B0C0F&line=2563EB&point=0B0C0F&area=true&area_color=DBEAFE&hide_border=true" alt="Contribution activity graph" width="92%">
 </picture>
 
 </div>
