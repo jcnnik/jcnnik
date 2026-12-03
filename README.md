@@ -1,14 +1,8 @@
-<!-- ============================================================ -->
-<!--  jcnnik · profile README                                     -->
-<!--  hand-tuned: every asset has a light and a dark variant,     -->
-<!--  palette matches jcnnik.github.io (black / silver / blue)    -->
-<!-- ============================================================ -->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0C0F,100:3E7BFA&text=Jannik%20%C2%B7%20Verix&fontColor=F7F8FA&fontSize=62&fontAlignY=36&desc=machine%20learning%20%C2%B7%20reverse%20engineering%20%C2%B7%20systems&descAlignY=56&descSize=17&animation=fadeIn" alt="" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=21&duration=2800&pause=900&color=3E7BFA&center=true&vCenter=true&width=620&lines=M.Sc.+Computer+Science+student;Research%3A+state-of-the-art+recommender+systems;AI+papers%2C+presented+around+the+world;Zen+Browser+team+member;I+take+software+apart+to+see+how+it+works" alt="M.Sc. Computer Science student · Zen Browser team · AI research · reverse engineering">
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=21&duration=2800&pause=900&color=3E7BFA&center=true&vCenter=true&width=620&lines=M.Sc.+Computer+Science+student;Research%3A+state-of-the-art+recommender+systems;Papers+at+AI+conferences+worldwide;Zen+Browser+team+member;I+take+software+apart+to+see+how+it+works" alt="M.Sc. Computer Science student · Zen Browser team · AI research · reverse engineering">
 
 <br>
 
@@ -24,31 +18,23 @@
 
 <br>
 
-## 🧭 About me
-
-> I care about the layer most people skip: what the machine actually does when you're not looking.
+## About me
 
 ```powershell
 PS C:\Users\Verix> Get-Developer | Format-List
 
 Name       : Jannik, online mostly known as Verix
-Degree     : B.Sc. Computer Science ✔  ·  M.Sc. in progress
-Team       : Zen Browser team member, you'll find me on the Zen Discord
-Research   : state-of-the-art recommender systems · ML papers presented at AI conferences around the world 🌏 (Shanghai, among others)
-Focus      : machine learning & recommender systems · prompt engineering · cybersecurity · reverse engineering · Android
-Habit      : automating everything that deserves automating
-Mindset    : can't walk past a bug. if it's broken, it gets fixed
-Contact    : GitHub @jcnnik (best way) · Discord v6z
-Links      : zen-browser.app · jcnnik.github.io
+Degree     : B.Sc. Computer Science, M.Sc. in progress
+Team       : Zen Browser
+Research   : state-of-the-art recommender systems, papers at AI conferences worldwide (Shanghai among them)
+Focus      : machine learning, recommender systems, prompt engineering, cybersecurity, reverse engineering, Android
+Habit      : automating whatever I'd otherwise do by hand
+Mindset    : can't walk past a bug without fixing it
+Contact    : GitHub @jcnnik (best way), Discord v6z
+Links      : zen-browser.app, jcnnik.github.io
 ```
 
-<div align="center">
-
-🧠 `Machine Learning` &nbsp;·&nbsp; 🛡️ `Cybersecurity` &nbsp;·&nbsp; ⚙️ `Reverse Engineering` &nbsp;·&nbsp; 📱 `Android Patching` &nbsp;·&nbsp; 🤖 `Systems Automation`
-
-</div>
-
-## 🧰 Toolbox
+## Toolbox
 
 <div align="center">
 
@@ -65,7 +51,7 @@ Links      : zen-browser.app · jcnnik.github.io
 
 </div>
 
-## 📊 Stats
+## Stats
 
 <div align="center">
 
@@ -94,38 +80,38 @@ Links      : zen-browser.app · jcnnik.github.io
 
 </div>
 
-## 🔨 What I'm building
+## What I work on
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
-### 🌀 Zen Browser
-Free, open source, Firefox based. Built around calm, deeply customizable browsing. I'm part of the team, you'll find me on the Zen Discord.
+### Zen Browser
+A free, open-source, Firefox-based browser that you can customize heavily. I'm on the team, and you can find me on the Zen Discord.
 
-[`zen-browser.app ↗`](https://zen-browser.app/)
+[`zen-browser.app`](https://zen-browser.app/)
 
 </td>
 <td valign="top" width="33%">
 
-### 📄 AI Research
-Published ML papers centered on state-of-the-art recommender systems, presented at AI conferences around the world, Shanghai among them.
+### AI research
+Published machine learning papers on recommender systems, presented at AI conferences in Shanghai and other places.
 
 <sub><i>Paper links coming soon</i></sub>
 
 </td>
 <td valign="top" width="33%">
 
-### ⚙️ RE & Tooling
-Binary analysis, Android app patching, Windows automation in PowerShell, and small sharp tools that do one thing well.
+### RE and tooling
+Binary analysis, Android app patching, Windows automation in PowerShell, and small single-purpose tools.
 
-[`github.com/jcnnik ↗`](https://github.com/jcnnik?tab=repositories)
+[`github.com/jcnnik`](https://github.com/jcnnik?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-## 🐍 Contribution snake
+## Contribution snake
 
 <div align="center">
 
